@@ -241,6 +241,7 @@ footer strong{display:block;color:#fff;font-size:16px;margin-bottom:2px}
 .ramassage h4{font-size:15px;font-weight:600;color:var(--doux)}
 .ramassage .semaine span{background:var(--teinte)}
 .ramassage .semaine span.ouvert{background:var(--accent);color:#fff}
+.ramassage-detail{margin:12px 0 0;padding-left:18px;display:grid;gap:4px;font-size:15px}
 .extra{margin-top:16px;padding-top:16px;border-top:1px solid var(--trait)}
 @media (max-width:560px){
   .wifi{grid-template-columns:1fr}
@@ -382,8 +383,16 @@ footer strong{display:block;color:#fff;font-size:16px;margin-bottom:2px}
     <div class="bloc">
       <div class="titre-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg><h3>Déchets et tri sélectif</h3></div>
       <p class="muted">Séparez plastiques et cartons des ordures ménagères, et jetez-les dans les bacs prévus à cet effet.</p>
-      
-      
+      <div class="lieux" style="margin-top:16px">
+        <div class="lieu lieu-fixe">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>
+          <span class="lieu-txt"><strong>Devant la maison</strong><small>Bacs recyclage et ordures ménagères</small></span>
+        </div>
+      </div>
+      <div class="ramassage"><h4>Jours de ramassage</h4>
+        <div class="semaine" aria-label="Jours de ramassage : mercredi, samedi">
+          <span>L</span><span>M</span><span class="ouvert">M</span><span>J</span><span>V</span><span class="ouvert">S</span><span>D</span>
+        </div><ul class="ramassage-detail"><li><strong>Mercredi matin</strong> : recyclage et ordures ménagères</li><li><strong>Samedi matin</strong> : ordures ménagères uniquement (pas de recyclage)</li></ul></div>
       
       <p class="merci">Merci de participer au respect du cadre de vie.</p>
     </div>
